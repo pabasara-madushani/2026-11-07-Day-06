@@ -85,3 +85,15 @@
 // console.log(CustomerList[0].items[0].itemName);
 
 
+
+//------------DOM Manipulation(DOM-Document Object Model)----------------
+
+// console.log(document);
+
+ //document.write("<h1>Hello World</h1>");
+ //document.write("<h2>Hello World</h2>");
+
+ let title = document.getElementById("title");
+ console.log(title);
+
+ title.innerText = "Saman Kumara";
