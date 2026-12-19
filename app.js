@@ -94,8 +94,23 @@
  //document.write("<h2>Hello World</h2>");
 
 
- let number = 0;
- function btnClickMeOnAction(){
+ // let number = 0;
+// function btnClickMeOnAction(){
 
-    title.innerText = "Saman Kumara - " + number++;
+//     title.innerText = "Saman Kumara - " + number++;
+// }
+
+
+
+ //-- Number Count APP -- 
+
+ let number = 0;
+ function btnIncrementOnAction(){
+  number++;
+  numberCount.innerText = "Number Count - " +number;
+}
+ function btnDecrementOnAction(){
+    number--;
+    numberCount.innerText = "Number Count - " +number;
+
 }
