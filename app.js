@@ -93,7 +93,9 @@
  //document.write("<h1>Hello World</h1>");
  //document.write("<h2>Hello World</h2>");
 
- let title = document.getElementById("title");
- console.log(title);
 
- title.innerText = "Saman Kumara";
+ let number = 0;
+ function btnClickMeOnAction(){
+
+    title.innerText = "Saman Kumara - " + number++;
+}
