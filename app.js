@@ -116,10 +116,29 @@
 
 //}
 
- function btnSubmitOnAction(){
-  let txtName = document.getElementById("txtName");
-    console.log(txtName.value);
+// function btnSubmitOnAction(){
+  //let txtName = document.getElementById("txtName");
+    //console.log(txtName.value);
 
-    submitedName.innerText = "My Name is - " + txtName.value;
+    //submitedName.innerText = "My Name is - " + txtName.value;
    
- }
+// }
+
+   function btnAddOnAction() {
+   let inputnum1 =document.getElementById("txtNum1").value;
+    let inputnum2 =document.getElementById("txtNum2").value;
+    let result = parseInt(inputnum1) + parseInt(inputnum2);
+   outPut.innerText = "Result is - " + result;
+
+
+}
+
+   function btnSubtractOnAction() {
+   let inputnum1 =document.getElementById("txtNum1").value;
+   let inputnum2 =document.getElementById("txtNum2").value;
+
+     let result = parseInt(inputnum1) - parseInt(inputnum2);
+    outPut.innerText = "Result is - " + result;
+
+
+}
